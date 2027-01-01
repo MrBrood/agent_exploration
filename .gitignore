@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+reports/
+traces/
+# 厂商手册有版权，只在本地使用
+docs/manuals/
